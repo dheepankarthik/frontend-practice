@@ -1,19 +1,22 @@
-img {
-    width: 195px;   
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-div {
-    padding: 24px;
+nav {
+    display:flex;
+    align-items: center;
+    justify-content: space-around;
+    background: linear-gradient(45deg, green, white, orange);
+    padding: 12px;
 }
 
-div.data, div.progLangs {
-    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-}
-
-section.dheepanAbout {
-    display: flex;
-}
-
-li {
-    margin: 5px;
+nav a {
+    padding: 5px;
+    text-decoration: none;
+    padding: 15px;
+    border-radius: 15px;
+    border: 1px solid black;
+    margin-top: 10px;
 }
