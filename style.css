@@ -1,0 +1,19 @@
+img {
+    width: 195px;   
+}
+
+div {
+    padding: 24px;
+}
+
+div.data, div.progLangs {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+section.dheepanAbout {
+    display: flex;
+}
+
+li {
+    margin: 5px;
+}
