@@ -4,19 +4,6 @@
     box-sizing: border-box;
 }
 
-nav {
-    display:flex;
-    align-items: center;
-    justify-content: space-around;
-    background: linear-gradient(45deg, green, white, orange);
-    padding: 12px;
-}
-
-nav a {
-    padding: 5px;
-    text-decoration: none;
-    padding: 15px;
-    border-radius: 15px;
-    border: 1px solid black;
-    margin-top: 10px;
+div {
+    margin: 15px;
 }
