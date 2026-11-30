@@ -4,28 +4,65 @@
     box-sizing: border-box;
 }
 
+/* ---------- Page layout ---------- */
 .container {
     display: flex;
     min-height: 100vh;
 }
 
+/* Each column: stack image on top of text, centered horizontally */
 .subcontainer {
-    flex: 1
+    flex: 1;
+    display: flex;
+    flex-direction: column;   /* image above text */
+    align-items: center;      /* center children horizontally */
+    padding: 20px 16px;
 }
 
-img {
+/* ---------- Image ---------- */
+.imgContainer {
+    margin-top: 20px;         /* replaces the broken 20px 50% 0 50% */
+}
+
+.imgContainer img {
     border-radius: 50%;
-    width: 100px;   
+    width: 100px;
+    height: 100px;
+    object-fit: cover;        /* stops photos from squashing */
+    display: block;           /* removes inline-image baseline gap */
 }
 
+/* ---------- Text ---------- */
+.detailsContainer {
+    margin-top: 16px;
+    max-width: 320px;         /* keeps the paragraph a readable width */
+    text-align: center;
+}
+
+.text {
+    line-height: 1.5;
+}
+
+/* ---------- Column backgrounds ---------- */
 div.img1 {
-    background-color: antiquewhite;
+    background: linear-gradient(45deg, #FCEFEF, #7FD8BE, #A1FCDF)
 }
 
 div.img2 {
-    background-color: aqua;
+    background: linear-gradient(60deg, #3DA35D, #3E8914, #96E072);
 }
 
 div.img3 {
-    background-color: chartreuse;
+    background: linear-gradient(30deg, #D1CA98, #EDBF85, #F7F06D);
+}
+
+/* ---------- Small screens: stack the columns ---------- */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+    }
+
+    .subcontainer {
+        padding: 24px 16px;
+    }
 }
