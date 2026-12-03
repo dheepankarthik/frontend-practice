@@ -4,24 +4,26 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Dheepan Karthik</title>
-    <script src="script.js"></script>
     <link rel="stylesheet" href="./style.css">
 </head>
 <body>
-    <div class="container">
-        <div class="subcontainer img1">
-            <div class="imgContainer"><img class="img1" src="./images/image1.jpg" alt=""></div>
-            <div class="detailsContainer"><p class="text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Quia atque iure accusamus, eum, nam aspernatur nemo asperiores neque alias voluptas quasi dolorum dignissimos vel fugit adipisci quibusdam earum obcaecati sed.</p></div>
-            
-        </div>
-        <div class="subcontainer img2">
-            <div class="imgContainer"><img class="img2" src="./images/image2.jpg" alt=""></div>
-            <div class="detailsContainer"><p class="text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Recusandae dolor ab architecto officiis at quibusdam, ut aperiam assumenda doloribus ipsum voluptatum? Praesentium inventore velit deserunt voluptas unde veniam, reiciendis cum?</p></div>
-        </div>
-        <div class="subcontainer img3">
-            <div class="imgContainer"><img class="img3" src="./images/image3.jpg" alt=""></div>
-            <div class="detailsContainer"><p class="text">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Praesentium eligendi at repellat quidem aperiam, pariatur culpa est minima porro explicabo, fugit sequi, sapiente officiis reprehenderit saepe quis iste incidunt! Impedit.</p></div>
-        </div>
+    <button id="open-drawer" aria-label="Open menu">☰ Menu</button>
+
+    <div id="drawer-backdrop" hidden></div>
+
+    <aside id="mobile-drawer" aria-label="Mobile navigation" hidden>
+    <div class="drawer-header">
+        <h2>Menu</h2>
+        <button id="close-drawer" aria-label="Close menu">&times;</button>
     </div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+    </aside>
+    <script src="script.js"></script>
+
 </body>
 </html>
