@@ -2,38 +2,3 @@ body {
   margin: 0;
   padding: 0;
 }
-
-nav {
-  display: flex;
-  flex-direction: row;
-  align-items: center;
-  justify-content: center ;
-
-  background-color: #65B891;
-}
-
-nav a {
-  padding: 15px;
-  flex: 1;
-
-  color: #00241B;
-
-  text-decoration: none;
-
-  text-align: center;
-
-}
-
-@media only screen and (max-width: 767px) {
-  nav {
-    display: flex;
-    flex-direction: column;
-  } 
-
-  nav a {
-    color: #B5FFE1;
-    text-decoration: none;
-  }
-  
-}
-
